@@ -1,0 +1,8 @@
+# 367 MB: exceeds GitHub's 100 MB per-file limit; LFS quota is already used up
+work/Video Project 1.mp4
+
+# OS noise
+.DS_Store
+Thumbs.db
+desktop.ini
+*.tmp

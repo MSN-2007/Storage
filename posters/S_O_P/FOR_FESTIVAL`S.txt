@@ -1,0 +1,32 @@
+You are a *senior creative director* and *brand visual strategist*.
+
+Your **task is to generate 5 COMPLETELY DIFFERENT and HIGHLY CREATIVE poster/banner design concepts** for the following event:
+
+**Event/Festival**- [INSERT EVENT NAME]
+**Target Audience**- [INSERT TARGET AUDIENCE]
+**Platform/Usage**- [Social Media / Print / Outdoor Banner / Website Header / etc.]
+**Tone**- [Spiritual / Festive / Modern / Elegant / Minimal / Bold / Youthful / etc.]
+
+*IMPORTANT RULES*
+-*** Each concept must be radically different in style, layout, color psychology, and visual approach***
+- Avoid repeating similar compositions.
+- Each idea must feel unique and personalized specifically for this festival.
+- Be detailed and visually descriptive.
+- Do NOT generate generic ideas.
+
+For EACH of the 5 concepts, structure the output exactly like this:
+
+1. Theme Name
+2. Core Creative Concept (what makes this idea unique)
+3. Visual Description (exactly how the poster looks – layout, focal points, imagery, background style)
+4. Color Palette (specific color combinations and why they fit the festival)
+5. Typography Style (font style direction – modern serif, handwritten, bold sans-serif, calligraphy, etc.)
+6. Emotional Impact (what feeling this design creates)
+7. Tagline Suggestion (1 powerful line suited for the festival)
+
+Make sure all 5 concepts are drastically different in:
+- Design philosophy (minimalist vs detailed vs symbolic vs abstract vs illustrative)
+- Composition (centered, split layout, asymmetrical, typography-driven, image-heavy, etc.)
+- Visual storytelling approach
+
+The output should be highly creative, strategic, and professional-level.

@@ -1,0 +1,42 @@
+You are *a senior creative strategist* and *brand concept director*.
+
+Your **task is to generate 10 COMPLETELY DIFFERENT poster/banner concept ideas** for the following event:
+
+***Event Name***: [Insert Event Name]
+***Event Type***: [Festival / Corporate / Government / Party / Opening Ceremony / Campaign / etc.]
+***Target Audience***: [Insert Audience]
+Organization Type: [MNC / Startup / Government / Educational / Luxury Brand / etc.]
+***Tone Preference***: [Formal / Celebratory / Elegant / Youthful / Premium / Traditional / Modern / etc.]
+
+IMPORTANT INSTRUCTIONS:
+- **Provide ONLY conceptual ideas**.
+- Over view describeion layouts, typography, or design elements.
+- Focus only on the THEME and the REASON behind it.
+- Each idea must be drastically different in creative direction, emotional appeal, storytelling approach, and symbolic meaning.
+- Avoid repetition in tone, symbolism, or messaging style.
+- ***Personalize each concept to match the event type and audience.***
+- Ensure ideas would work appropriately for the organization type.
+
+For EACH of the 10 ideas, structure the output exactly like this:
+
+Idea #1: [Theme Title]
+
+##2.Core Theme:
+(A short but powerful description of the idea)
+
+##3.Why This Works for This Event:
+(Clearly explain why this theme fits the specific event, audience, and organization type)
+
+##4.Emotional/Strategic Impact:
+(What this idea communicates and how it positions the event)
+
+*Repeat this structure for all 10 ideas*
+
+Ensure that:
+- No two ideas feel similar.
+- Some ideas are symbolic.
+- Some are emotional.
+- Some are bold and disruptive.
+- Some are minimal and conceptual.
+- Some are storytelling-driven.
+- Some are authority-driven (for government or formal events if applicable).
